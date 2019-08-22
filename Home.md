@@ -21,7 +21,8 @@ TetrisShip is a battleship game on Windows that uses Tetris blocks in place of s
 ## Gameplay
 Gameplay loop goes like this:
 
-**PLACEMENT PHASE**
+#### **PLACEMENT PHASE**
+
 * Player One places seven pieces
   * Player One confirms placement
   * Screen changes to an intermediary blank grid
@@ -31,7 +32,9 @@ Gameplay loop goes like this:
   * Screen changes to an intermediary blank grid
   * Player Two switches seats with Player One
 * Player one confirms they are sitting down
-**BATTLE PHASE**
+
+#### **BATTLE PHASE**
+
 * Screen changes to display Player One's shots
 * Player One chooses one square
   * The game confirms a hit with a X or a miss with a O
