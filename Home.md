@@ -1,4 +1,4 @@
-# Battleship!
+# Rattleship! The Battleship Knockoff!
 
 ## Team
 ### Team Designation
@@ -11,6 +11,7 @@ s2-2019-05-06
 * some dude
 
 ## Gameplay Overview
+
 
 ## Game Screens and Flow
 
