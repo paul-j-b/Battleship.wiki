@@ -15,7 +15,7 @@ s2-2019-05-06
 TetrisShip is a battleship game on Windows that uses Tetris blocks in place of ships. The game is designed for 2 players and each player needs to place their 7 “battleships” on a 10x10 grid. Each ship is in the shape of one of the 7 tetris pieces and takes up 4 cells of the grid. The other player must not be watching this step and once complete, this player then places their own ships while the first player looks away. Once the ships are all placed, the players take turns selecting one grid cell at a time trying to “hit” the opponent’s ships. If a player "sinks" an enemy ship by hitting all the grid cells that the ship occupies, the opponent must declare that a ship has been sunk. Once one of the players has sunk all the opponents ships, that player wins and the game is over.
 
 ## Game Screens and Flow
-![](https://imgur.com/84753988-8961-4e4b-867e-0deeb13de4dd)
+![](https://i.imgur.com/USzEK7O.png)
 
 ## User Interface
 
