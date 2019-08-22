@@ -16,6 +16,7 @@ TetrisShip is a battleship game on Windows that uses Tetris blocks in place of s
 
 ## Game Screens and Flow
 ![](https://i.imgur.com/USzEK7O.png)
+![](https://i.imgur.com/QSYnn5l.png)
 
 ## User Interface
 
