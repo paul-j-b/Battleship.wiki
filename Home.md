@@ -1,4 +1,5 @@
-# Rattleship! The Battleship Knockoff!
+# TETRISship!
+![a bunch of tetris pieces menacing a small child](https://raw.githubusercontent.com/paul-j-b/Battleship/master/child.jpg)
 
 ## Team
 ### Team Designation
@@ -20,6 +21,8 @@ s2-2019-05-06
 ## Gameplay
 
 ## Assets
+![tetris pieces, the original 7](https://raw.githubusercontent.com/paul-j-b/Battleship/master/tetris.jpg)
+
 
 
 
