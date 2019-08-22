@@ -16,7 +16,6 @@ TetrisShip is a battleship game on Windows that uses Tetris blocks in place of s
 
 ## Game Screens and Flow
 
-![](https://github.com/paul-j-b/Battleship/blob/master/1.png?raw=true)
 ## User Interface
 
 ## Gameplay
@@ -47,6 +46,11 @@ Gameplay loop goes like this:
 * Screen changes to intermediary blank grid
 * Player One switches seats with Player Two and confirms turn
 * Repeat BATTLE PHASE
+
+A hit is defined as when a player picks a square that is occupied by the other player's battleship/piece. One hit is added to the player's score. When all of the squares that make up a single battleship is hit, the battleship is considered "sunk". 
+
+* When a player successfully "sinks" all of their opponent's battleship pieces, the game switches to the victory screen showing all of the pieces that both players have sunk.
+* The game is over and the user is prompted to either quit the game or begin a new game.
 
 
 
