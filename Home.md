@@ -19,6 +19,11 @@ s2-2019-05-06
 ## User Interface
 
 ## Gameplay
+Gameplay loop goes like this:
+
+PLACEMENT PHASE
+
+
 
 ## Assets
 ![tetris pieces, the original 7](https://raw.githubusercontent.com/paul-j-b/Battleship/master/tetris.jpg)
