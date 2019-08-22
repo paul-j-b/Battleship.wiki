@@ -12,6 +12,13 @@ s2-2019-05-06
 
 ## Gameplay Overview
 
+## Game Screens and Flow
+
+## User Interface
+
+## Gameplay
+
+## Assets
 
 
 
