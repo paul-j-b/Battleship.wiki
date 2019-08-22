@@ -8,8 +8,8 @@ s2-2019-05-06
 ### Team Members
 * Paul Broersen - 102671673
 * Amelia Chin - 102453648
+* Nicholas Hasan 102254579
 * Cameron Anderson
-* some dude
 
 ## Gameplay Overview
 
