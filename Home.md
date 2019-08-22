@@ -22,6 +22,10 @@ s2-2019-05-06
 
 ## Assets
 ![tetris pieces, the original 7](https://raw.githubusercontent.com/paul-j-b/Battleship/master/tetris.jpg)
+Pieces for the game
+
+[![youtube thumbnail for tetris 99 main theme](https://raw.githubusercontent.com/paul-j-b/Battleship/master/tetris99.png)](https://www.youtube.com/watch?v=63hoSNvS6Z4)
+Music for the game
 
 
 
