@@ -23,23 +23,23 @@ Gameplay loop goes like this:
 
 **PLACEMENT PHASE**
 * Player One places seven pieces
-..* Player One confirms placement
-..* Screen changes to an intermediary blank grid
-..* Player One switches seats with Player Two
+  * Player One confirms placement
+  * Screen changes to an intermediary blank grid
+  * Player One switches seats with Player Two
 * Player Two places seven pieces
-..* Player Two confirms placement
-..* Screen changes to an intermediary blank grid
-..* Player Two switches seats with Player One
+  * Player Two confirms placement
+  * Screen changes to an intermediary blank grid
+  * Player Two switches seats with Player One
 * Player one confirms they are sitting down
 **BATTLE PHASE**
 * Screen changes to display Player One's shots
 * Player One chooses one square
-..* The game confirms a hit with a X or a miss with a O
+  * The game confirms a hit with a X or a miss with a O
 * Screen changes to intermediary blank grid
 * Player Two switches seats with Player One and confirms their turn
 * Screen changes to display Player One's shots
 * Player Two chooses one square
-..* The game confirms a hit with a X or a miss with a O
+  * The game confirms a hit with a X or a miss with a O
 * Screen changes to intermediary blank grid
 * Player One switches seats with Player Two and confirms turn
 * Repeat BATTLE PHASE
