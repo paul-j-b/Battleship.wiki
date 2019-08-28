@@ -17,7 +17,7 @@ TetrisShip is a battleship game on Windows that uses Tetris blocks in place of s
 ## Game Screens and Flow
 ![](https://i.imgur.com/USzEK7O.png)
 ![](https://github.com/paul-j-b/Battleship/blob/0672aa0f70dcaffd27d65b22b5d3b1de065b2d26/1.png)
-![](https://i.imgur.com/QSYnn5l.png)
+![](https://github.com/paul-j-b/Battleship/blob/master/game%20plan.png)
 
 ## User Interface
 Once started, the program displays a splash screen before transitioning to the Main Menu. This menu has 3 choices, “Start Game”, “Options” and “Quit”.  Choosing “Quit” exits the program immediately, while choosing “Play Game" transitions to the game screen and prompts Player 1 to arrange their ships. 
