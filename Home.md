@@ -9,7 +9,7 @@ s2-2019-05-06
 * Paul Broersen - 102671673
 * Amelia Chin - 102453648
 * Nicholas Hasan - 102254579
-* Cameron Anderson
+* Cameron Anderson - 101098802
 
 ## Gameplay Overview
 TetrisShip is a battleship game on Windows that uses Tetris blocks in place of ships. The game is designed for 2 players and each player needs to place their 7 “battleships” on a 10x10 grid. Each ship is in the shape of one of the 7 tetris pieces and takes up 4 cells of the grid. The other player must not be watching this step and once complete, this player then places their own ships while the first player looks away. Once the ships are all placed, the players take turns selecting one grid cell at a time trying to “hit” the opponent’s ships. If a player "sinks" an enemy ship by hitting all the grid cells that the ship occupies, the opponent must declare that a ship has been sunk. Once one of the players has sunk all the opponents ships, that player wins and the game is over.
