@@ -1,4 +1,5 @@
 # TETRISship!
+THE GREATEST EXTENDED FEATURE FOR A GOOD BATTLESHIP GAME
 ![a bunch of tetris pieces menacing a small child](https://raw.githubusercontent.com/paul-j-b/Battleship/master/child.jpg)
 
 ## Team
