@@ -8,4 +8,4 @@ HighScoreController.vb		- Line 118: Fix indentation.
 
 MenuController.vb		- Line 189: Determines*
 
-UtilityFunctions.vb		- Method summaries needed after line 214
+UtilityFunctions.vb\t\t- Method summaries needed after line 214
