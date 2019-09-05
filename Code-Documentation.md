@@ -1,11 +1,23 @@
-GameController.vb		- Lines 112 & 122: Comments needed.
+GameController.vb
 
-GameLogic.vb			- Class summary.
+- Lines 112 & 122: Comments needed.
 
-GameResources.vb		- Many comments needed. Rearrange fields/comments.
+GameLogic.vb
 
-HighScoreController.vb		- Line 118: Fix indentation.
+- Class summary.
 
-MenuController.vb		- Line 189: Determines*
+GameResources.vb
 
-UtilityFunctions.vb\t\t- Method summaries needed after line 214
+- Many comments needed. Rearrange fields/comments.
+
+HighScoreController.vb
+
+- Line 118: Fix indentation.
+
+MenuController.vb
+
+- Line 189: Determines*
+
+UtilityFunctions.vb
+
+- Method summaries needed after line 214
