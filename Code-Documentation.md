@@ -21,3 +21,11 @@ MenuController.vb
 UtilityFunctions.vb
 
 - Method summaries needed after line 214
+
+Player.vb
+
+- Lines 41, 84, 117, 134 & 201: Comments needed.
+
+Ship.vb
+
+- Lines 67, 73, 105 & 119: Comments needed.
