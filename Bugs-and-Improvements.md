@@ -10,6 +10,12 @@ Line 68:
 
 - Change Direction.LeftRight to Direction.UpDown.
 
+### MenuController.vb:
+
+Line 250: 
+
+- PerformSetupMenuAction() always sets difficulty to hard.
+
 ## Improvements
 
 - Mute button.
