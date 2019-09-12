@@ -1,6 +1,6 @@
 GameResources.vb
 
-- Many comments needed. Rearrange fields/comments.
+- Many comments needed.
 
 UtilityFunctions.vb
 
