@@ -35,6 +35,10 @@
         SwinGame.ico
         - The icon image file used for Swin Game.
 
+## TMP Folder
+    
+    This folder is used to store temporary files used during an individual iteration of the game which do not need to be retained long term for the game to function. 
+
 ## SRC Folder
 
     DeploymentController.vb
