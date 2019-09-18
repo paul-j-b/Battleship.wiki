@@ -1,4 +1,4 @@
-Resources Folder
+## Resources Folder
 
     1. Animations Folder
         * splash.txt
@@ -19,7 +19,58 @@ Resources Folder
         * maven_pro_regular.ttf
         - All of the above files have the sentence "The quick brown fox jumps over the lazy dog. 1234567890" in their respective fonts
 
-    4. 
+    4. Images Folder
+        - This folder contains many .png and .jpg image files, used at various points during the game
+
+    5. Panels Folder
+        FileDialog.txt
+        - This file loads the bitmaps for various panes within the game display.
+
+    6. Sounds Folder
+        - This folder contains many .wav files, as well as a .mp3 and a .ogg file, used for various sound requirements during the game.
+
+    7. Files not in separate folders
+        highscores.txt
+        - This folder contains the current high score data in hexadecimal format. 
+        SwinGame.ico
+        - The icon image file used for Swin Game.
+
+## SRC Folder
+
+    DeploymentController.vb
+    - This file contains the code used to control the period of the game where the players place their ships.
+
+    DiscoveryController.vb
+    - This file contains the code used during the main game, where the players are attemtping to sink each other's ships.
+
+    EndingGameController.vb
+    - This file contains the code used at the end of the game, used to display the win/lose screens.
+
+    GameController.vb
+    - This file contains the code to manage user input, and display the state of the game, such as what screen is currently in use
+
+    GameLogic.vb
+    - This file contains the code used to keep the file running on a loop of drawing the game screen in the correct state and handle user input until the program is closed.
+
+    GameResources.vb
+    - This file contains the code to load all resources used during the game, such as images and sounds.
+
+    GameState.vb
+    - This file contains the code to indicate the game state, in other words, which screen the player is using, or what stage of the game they are up to, such as the battle phase or the deployment phase.
+
+    HighScoreController.vb
+    - This file contains the code used to collect, save and display high score data.
+
+    MenuController.vb
+    - This file contains the code used to draw the menus, and control the user's interactions with the menus. 
+
+    UtilityFunctions.vb
+    - This file contains the code used to draw the game maps and handle mouse interaction
+ 
+   
+ 
+  
+
 
 
    
