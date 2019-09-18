@@ -66,6 +66,20 @@
 
     UtilityFunctions.vb
     - This file contains the code used to draw the game maps and handle mouse interaction
+
+## Other Files
+    
+    build.sh
+    - Compiles the code to be run
+
+    clean.sh
+    - Deletes any files that are in the tmp folder, used to store temporary data relevant to a specific iteration of the program. 
+
+    contributors.txt
+    - Presumably, the original writers of the code provided, based on this file containing the names of 5 people.
+
+    run.sh
+    - Start the game!
  
    
  
